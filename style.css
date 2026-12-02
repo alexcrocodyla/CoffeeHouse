@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5eee6;
+    color: #382719;
+}
+
+header {
+    background: #382719;
+    color: white;
+    padding: 25px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #d6a56c;
+}
+
+#home {
+    text-align: center;
+    padding: 120px 20px;
+    background: #d6b895;
+}
+
+#home h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.button {
+    background: #382719;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background: #65452d;
+}
+
+#menu {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+#menu h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.product {
+    display: inline-block;
+    background: white;
+    padding: 30px;
+    margin: 15px;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+.product h3 {
+    margin-bottom: 15px;
+}
+
+.product p {
+    font-size: 20px;
+    color: #95663d;
+}
+
+#contact {
+    text-align: center;
+    padding: 50px;
+    background: #382719;
+    color: white;
+}.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.product {
+    background: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h3 {
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.product button {
+    background: #382719;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #00000025;
+}
+
+.product button:hover {
+    background: #95663d;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    #home h2 {
+        font-size: 30px;
+    }
+
+    .product {
+        width: 90%;
+    }
+}
